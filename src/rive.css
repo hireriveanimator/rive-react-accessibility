@@ -1,0 +1,7 @@
+/* The semantic overlay positions itself against the nearest positioned
+   ancestor of the canvas. Without position: relative it can end up offset. */
+.rive-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
